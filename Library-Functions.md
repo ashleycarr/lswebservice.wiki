@@ -8,7 +8,7 @@ This file contains a number of functions used for the Lifesaver Web Service
 ```PHP
 getClosestProfessionals(\Lifesaver\Library\pdo $dbh, float $lat, float $lon, integer $maxResults)
 ```
-returns an assoc array of the closest professionals to the user
+_Returns an assoc array of the closest professionals to the user_
 ###Parameters
 * \Lifesaver\Library\pdo $dbh PDO connection to the local database
 * float $lat Latitude of user
@@ -20,7 +20,7 @@ returns an assoc array of the closest professionals to the user
 ```PHP
 localDBConnect($dbName, $username, $password)
 ```
-creates a new PDO object to the local DB
+_Creates a new PDO object to the local DB._
 ###Parameters
 * string $dbName The database name to connect to.
 * string $username MySQL Username	
