@@ -7,9 +7,9 @@ Importantly, the "Content-Type" header must be set to "application/json".
 
 The JSON request itself must contain the following three parameters:
 
-* "lat" - A valid latitude floating point number between +/- 90 degrees.
-* "lon" - A valid longitude floating point number between +/- 180 degrees.
-* "numResults" - A positive integer representing how many professionals to return.
+* __"lat"__ - A valid latitude floating point number between +/- 90 degrees.
+* __"lon"__ - A valid longitude floating point number between +/- 180 degrees.
+* __"numResults"__ - A positive integer representing how many professionals to return.
 
 ##Example Request
 ```JSON
