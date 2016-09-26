@@ -15,3 +15,5 @@ Constructor method
 __tostring()
 ```
 Encodes the results as a json object for sending to the client.
+###Returns
+string - JSON encoded string ready to send.
