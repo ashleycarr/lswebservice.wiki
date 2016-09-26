@@ -31,8 +31,8 @@ Upon receiving a correctly formatted request, the server will respond with the r
 
 Following the result set is an array of statistics of the request with the following keys for debug purposes:
 
-* "queryTime" - the time in milliseconds the query took to process on the remote server
-* "searchRadius" - the diameter in km the geolocation algorithm searched around the location provided in the request to provide the results.
+* __"queryTime"__ - the time in milliseconds the query took to process on the remote server
+* __"searchRadius"__ - the diameter in km the geolocation algorithm searched around the location provided in the request to provide the results.
 
 ##Example Response
 ```JSON
@@ -91,7 +91,7 @@ Following the result set is an array of statistics of the request with the follo
   ],
   "statistics": {
     "queryTime": "39.192ms",
-    "searchRadias": "28.4672km"
+    "searchRadius": "28.4672km"
   }
 }
 ```
