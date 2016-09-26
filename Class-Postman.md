@@ -2,14 +2,14 @@
 This class handles sending and receiving of API requests and responses.
 ##Public Methods
 ***
-###getClientRequest()
+##getClientRequest()
 ```PHP
 getClientRequest()
 ```
 Receives the client post request and returns an apiRequest object.
 
 ***
-###sendClientResponse()
+##sendClientResponse()
 ```PHP
 sendClientResponse(\Lifesaver\APIHandlers\Response $response) 
 ```
@@ -18,7 +18,7 @@ Sends the client a result set response.
 * \Lifesaver\APIHandlers\Response $response the result set response object to send
 
 ***
-###setExpectedHeaders()
+##setExpectedHeaders()
 ```PHP
 setExpectedHeaders(array $headerVals) 
 ```
@@ -26,7 +26,7 @@ setExpectedHeaders(array $headerVals)
 * array $headerVals Assoc array of required headers
 
 ***
-###sendHeaders()
+##sendHeaders()
 ```PHP
 sendHeaders($codeNum)
 ```
@@ -35,7 +35,7 @@ Sends the client the appropriate headers
 * $codeNum the HTTP response code number to send
 
 ***
-###sendJSONContentTypeHeader()
+##sendJSONContentTypeHeader()
 ```PHP
 sendJSONContentTypeHeader()
 ```
