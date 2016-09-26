@@ -1,7 +1,16 @@
 This class handles user logins.
+
+1. [__construct()](#1)
+1. [authenticate()](#2)
+1. [updatePassword()](#3)
+1. [setLoggedIn()](#4)
+1. [setLastActivity()](#5)
+1. [isLoggedIn()](#6)
+1. [getUsername()](#7)
+
 ##Public Methods:
 ***
-##__construct()
+##<a name="1"></a>__construct()
 ```PHP
 __construct($userName) 
 ```
@@ -10,7 +19,7 @@ Class constructor.
 * string $userName The username of this logged in user.
 
 ***
-##authenticate()
+##<a name="2"></a>authenticate()
 ```PHP
 authenticate(string $password)
 ```
@@ -22,7 +31,7 @@ authenticates a user by verifying their credentials in the database.
 * Boolean - true if verified
 
 ***
-##updatePassword()
+##<a name="3"></a>updatePassword()
 ```PHP
 updatePassword(string  $oldPassword, string  $newPassword)
 ```
@@ -35,19 +44,19 @@ updates a users password in the database
 * boolean — true if the password was successfully updated
 
 ***
-##setLoggedIn()
+##<a name="4"></a>setLoggedIn()
 ```PHP
 setLoggedIn()
 ```
 set's the user as logged in.
 ***
-##setLastActivity()
+##<a name="5"></a>setLastActivity()
 ```PHP
 setLastActivity()
 ```
 Updates the user's last activity timestamp for timeouts.
 ***
-##isLoggedIn()
+##<a name="6"></a>isLoggedIn()
 ```PHP
 isLoggedIn()
 ```
@@ -56,7 +65,7 @@ This method checks to see if the user is logged in and has not timed out.
 * boolean — true if the user is logged in
 
 ***
-##getUsername()
+##<a name="7"></a>getUsername()
 ```PHP
 getUsername()
 ```
