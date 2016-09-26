@@ -1,0 +1,16 @@
+#Administration Website
+
+##Access
+After successful installation, accessing the back end of the service to input professionals is a matter of navigating to the administration page in any web browser.  This will present you with a login page where you will need to enter your credentials set up during installation.
+
+##Adding professionals
+Simply clicking on the "Add Professional" link on the navigation panel will present a window where you will be able to add a professional.  In this window you will enter the professional's name, address, email and phone number.  This will be used to generate a latitude and longitude automatically for the address using google's geocoding API.
+
+##Searching for an existing professional
+Click on the "Search Professionals" link on the navigation panel.  This will present you a window where you can enter the name of the professional you would like to select.  After clicking search, a list of professionals that match the search string will be presented.
+
+##Deleting professionals
+After each entry in the main professional list in the center of the screen is the delete icon which looks like a trash can:
+![Delete Icon](https://github.com/ashleycarr/lswebservice/blob/master/admin/images/trash.png)
+
+Clicking on this icon following the the professional you wish to delete will immediately remove it from the database.
