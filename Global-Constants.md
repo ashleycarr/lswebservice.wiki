@@ -1,8 +1,10 @@
 ##Admin Website Constants
 ###ADMIN_RESULTSPERPAGE
 * Integer value for the number of results to view on the Admin Site per page.
+
 ###ADMIN_LIB_DIRECTORY
 * String value for the directory for the admin library
+
 ###GOOGLE_GEOAPIKEY
 * String value for the Google Geocoding API Key obtained from Google's developer website.
 
