@@ -5,6 +5,9 @@ This wiki contains documentation for the Web service application for the Life Sa
 
 This application recieves API calls from the LifeSaver Android application, which retrieves a list of mental health professionals based on the clients current latitude and longitude.
 
+##About
+[About](About)
+
 ##Usage and installation
 * [Installation](Installation)
 * [Administration Website](Administration-Website)
