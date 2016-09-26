@@ -20,4 +20,4 @@ __tostring()
 ```
 _Encodes the results as a json object for sending to the client._
 ###Returns
-string - JSON encoded string ready to send.
+* string - JSON encoded string ready to send.
