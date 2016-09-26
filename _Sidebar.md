@@ -14,3 +14,4 @@
     * [Class Response](Class-Response)
     * [Class User](Class-User)
     * [Library Functions](Library-Functions)
+    * [Global Constants](Global-Constants)
