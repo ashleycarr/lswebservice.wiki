@@ -2,7 +2,7 @@
 Installation of the Lifesaver web service is completed in two main parts.
 
 ##Requirements
-The Lifesaver web service requires an apache server with PHP and MySQL 6.5+ installed.  The service will perform much better however in environments with MySQL 7.0+ installed due to the advanced geospatial and POSTGIS functions available.
+The Lifesaver web service requires an apache server with PHP and MySQL 5.5+ installed.  The service will perform much better however in environments with MySQL 7.0+ installed due to the advanced geospatial and POSTGIS functions available.
 
 ##Uploading application
 This is a simple matter of extracting the application to a public folder available on your server.
