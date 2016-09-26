@@ -22,5 +22,5 @@ creates a new PDO object to the local DB
 * string $username MySQL Username	
 * string $password MySQL Password
 
-##Returns
+###Returns
 PDO object on successful connection
