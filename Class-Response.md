@@ -5,7 +5,7 @@ This class handles the formatting of the response to the client request
 
 ##Public Methods
 ***
-##__construct($resultSet)
+##__construct()
 ```PHP
 __construct($resultSet)
 ```
