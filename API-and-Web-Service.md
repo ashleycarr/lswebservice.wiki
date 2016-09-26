@@ -12,6 +12,7 @@ The JSON request itself must contain the following three parameters:
 * "numResults" - A positive integer representing how many professionals to return.
 
 ##Example Request
+```JSON
     {
       "lat": -31.8909840,
       "lon": 115.7871080,
