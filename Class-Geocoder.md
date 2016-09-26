@@ -27,6 +27,7 @@ getCoordinatesOfStreetAddress(string $address)
 Returns the geo coordinates of a street address.
 ###Parameters
 * string $address Raw address string to look up.
+
 ###Returns
 * Associative array containing two keys
     * 'latitude' - latitude of address
