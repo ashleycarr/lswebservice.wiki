@@ -1,4 +1,3 @@
-#Class: Postman
 This class handles sending and receiving of API requests and responses.
 ##Public Methods
 ***
