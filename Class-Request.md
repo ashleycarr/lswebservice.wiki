@@ -1,11 +1,11 @@
 This class handles and verifies JSON formatted requests from the client.
 
-1. [__construct](#1)
+1. [__Construct()](#1)
 1. [getRequestParameters()](#2)
 
 ##Public Methods
 ***
-##<a name="1"></a>__construct()
+##<a name="1"></a>__Construct()
 ```PHP
 __construct(string $code)
 ```
