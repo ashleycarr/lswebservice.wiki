@@ -1,5 +1,3 @@
-#API and Web Service:
-
 ##API Message Formatting
 HTTP Post Request calls to the web service are to be in JSON format.
 
