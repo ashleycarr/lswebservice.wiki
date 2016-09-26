@@ -4,8 +4,9 @@
 __construct($resultSet)
 ```
 Constructor method
-##Parameters:
-array $resultSet An associative array containing the response result set.
+###Parameters:
+* array $resultSet An associative array containing the response result set.
+
 ***
 ##__tostring()
 ```PHP
