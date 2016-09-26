@@ -20,3 +20,4 @@ This application recieves API calls from the LifeSaver Android application, whic
 * [Class Response](Class-Response)
 * [Class User](Class-User)
 * [Library Functions](Library-Functions)
+* [Global Constants](Global-Constants)
