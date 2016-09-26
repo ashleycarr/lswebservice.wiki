@@ -3,6 +3,6 @@
 ##Welcome to the Lifesaver web service wiki!
 
 ##Contents:
-* Installation
+* [Installation](https://github.com/ashleycarr/lswebservice/wiki/Installation)
 * [Administration Website](https://github.com/ashleycarr/lswebservice/wiki/Administration-Website)
 * [API and Web Service Requests](https://github.com/ashleycarr/lswebservice/wiki/API-and-Web-Service)
