@@ -1,10 +1,10 @@
 This file contains a number of functions used for the Lifesaver Web Service
 
-1. [getClosestProfessionals()](#1)
-1. [localDBConnect()](#2)
+1. [getClosestProfessionals()](#getclosestprofessionals)
+1. [localDBConnect()](#localdbconnect)
 
 ***
-##<a name="1"></a>getClosestProfessionals()
+##getClosestProfessionals()
 ```PHP
 getClosestProfessionals(\Lifesaver\Library\pdo $dbh, float $lat, float $lon, integer $maxResults)
 ```
@@ -16,7 +16,7 @@ _Returns an assoc array of the closest professionals to the user_
 * integer $maxResults maximum number of results to return
 
 ***
-##<a name="2"></a>localDBConnect()
+##localDBConnect()
 ```PHP
 localDBConnect($dbName, $username, $password)
 ```
