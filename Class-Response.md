@@ -1,4 +1,4 @@
-#Class: Response
+This class handles the formatting of the response to the client request
 ##__construct($resultSet)
 ```PHP
 __construct($resultSet)
