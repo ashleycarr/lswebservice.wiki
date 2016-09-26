@@ -2,7 +2,7 @@
 This class handles user logins.
 ##Public Methods:
 ***
-__construct()
+##__construct()
 ```PHP
 __construct($userName) 
 ```
