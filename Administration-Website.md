@@ -10,7 +10,7 @@ Simply clicking on the "Add Professional" link on the navigation panel will pres
 Click on the "Search Professionals" link on the navigation panel.  This will present you a window where you can enter the name of the professional you would like to select.  After clicking search, a list of professionals that match the search string will be presented.
 
 ##Deleting professionals
-After each entry in the main professional list in the center of the screen is the delete icon which looks like a trash can:
+After each entry in the main professional list in the center of the screen is the trash can icon:
 
 ![Delete Icon](https://github.com/ashleycarr/lswebservice/blob/master/admin/images/trash.png)
 
