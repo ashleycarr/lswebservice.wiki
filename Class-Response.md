@@ -1,11 +1,11 @@
 This class handles the formatting of the response to the client request
 
-1. [__construct()](#1)
-1. [__tostring()](#2)
+1. [__construct()](#__construct)
+1. [__tostring()](#__tostring)
 
 ##Public Methods
 ***
-##<a name='1'></a>__construct($resultSet)
+##__construct($resultSet)
 ```PHP
 __construct($resultSet)
 ```
@@ -14,7 +14,7 @@ _Constructor method_
 * array $resultSet An associative array containing the response result set.
 
 ***
-##<a name='2'></a>__tostring()
+##__tostring()
 ```PHP
 __tostring()
 ```
