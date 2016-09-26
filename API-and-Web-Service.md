@@ -18,7 +18,7 @@ The JSON request itself must contain the following three parameters:
       "lon": 115.7871080,
       "numResults": 5
     }
-
+'
 ##Reponse
 Upon receiving a correctly formatted request, the server will respond with the result set.  This result set contains an array of professionals under "results" with the following keys.
 
