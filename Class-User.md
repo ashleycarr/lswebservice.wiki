@@ -55,5 +55,5 @@ boolean — true if the user is logged in
 ```PHP
 getUsername()
 ```
-###Returns:
+###Returns
 string — the username of this user.
