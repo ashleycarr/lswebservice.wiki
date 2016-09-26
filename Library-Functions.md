@@ -1,4 +1,6 @@
-This file contains a number of functions used for the Lifesaver Web Service
+__This file contains a number of functions used for the Lifesaver Web Service__
+
+#Functions
 
 1. [getClosestProfessionals()](#getclosestprofessionals)
 1. [localDBConnect()](#localdbconnect)
