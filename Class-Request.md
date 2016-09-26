@@ -7,7 +7,8 @@ __construct(string $code)
 ```
 Constructor Method
 ###Parameters
-string $code the received JSON code string from client
+* string $code the received JSON code string from client
+
 ***
 ##getRequestParameters()
 ```PHP
