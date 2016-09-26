@@ -13,9 +13,9 @@ The JSON request itself must contain the following three parameters:
 
 ##Example Request
     {
-      `"lat"`:-31.8909840,
-      `"lon"`:115.7871080,
-      `"numResults"`: 5
+      "lat": -31.8909840,
+      "lon": 115.7871080,
+      "numResults": 5
     }
 
 ##Reponse
