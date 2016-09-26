@@ -1,4 +1,3 @@
-#Class: Geocoder
 This class handles conversion of a street address to latitude and longidude coordinates via the Google Maps Geocoding API.
 ##Public Methods
 
