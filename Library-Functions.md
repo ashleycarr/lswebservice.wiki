@@ -1,7 +1,7 @@
 This file contains a number of functions used for the Lifesaver Web Service
 
 1. [getClosestProfessionals()](#1)
-2. [localDBConnect()](#2)
+1. [localDBConnect()](#2)
 
 ***
 ##<a name="1"></a>getClosestProfessionals()
