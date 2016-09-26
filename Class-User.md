@@ -32,7 +32,7 @@ updates a users password in the database
 * string $oldPassword the user's old password
 * string $newPassword the user's new password to update
 
-##Returns
+###Returns
 * boolean — true if the password was successfully updated
 
 ***
