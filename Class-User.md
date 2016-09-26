@@ -14,7 +14,7 @@ This class handles user logins.
 ```PHP
 __construct($userName) 
 ```
-_Class constructor._
+__Class constructor.__
 ###Parameters
 * string $userName The username of this logged in user.
 
@@ -23,7 +23,7 @@ _Class constructor._
 ```PHP
 authenticate(string $password)
 ```
-_authenticates a user by verifying their credentials in the database._
+__Authenticates a user by verifying their credentials in the database.__
 ###Parameters
 * string $password the user's password
 
@@ -35,7 +35,7 @@ _authenticates a user by verifying their credentials in the database._
 ```PHP
 updatePassword(string  $oldPassword, string  $newPassword)
 ```
-_updates a users password in the database_
+__Updates a users password in the database__
 ###Parameters
 * string $oldPassword the user's old password
 * string $newPassword the user's new password to update
@@ -48,19 +48,19 @@ _updates a users password in the database_
 ```PHP
 setLoggedIn()
 ```
-_set's the user as logged in._
+__Set's the user as logged in.__
 ***
 ##<a name="5"></a>setLastActivity()
 ```PHP
 setLastActivity()
 ```
-_Updates the user's last activity timestamp for timeouts._
+__Updates the user's last activity timestamp for timeouts.__
 ***
 ##<a name="6"></a>isLoggedIn()
 ```PHP
 isLoggedIn()
 ```
-This method checks to see if the user is logged in and has not timed out.
+__Checks to see if the user is logged in and has not timed out.__
 ###Returns
 * boolean — true if the user is logged in
 
@@ -69,6 +69,6 @@ This method checks to see if the user is logged in and has not timed out.
 ```PHP
 getUsername()
 ```
-_Returns the username of this logged in user_
+__Returns the username of this logged in user__
 ###Returns
 * string — the username of this user.
