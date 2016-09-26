@@ -1,10 +1,10 @@
-This class handles conversion of a street address to latitude and longidude coordinates via the Google Maps Geocoding API.
+__This class handles conversion of a street address to latitude and longidude coordinates via the Google Maps Geocoding API.__
+
+##Public Methods
 
 1. [__Construct()](#__construct)
 1. [setRegion()](#setregion)
 1. [getCoordinatesOfStreetAddress()](#getcoordinatesofstreetaddress)
-
-##Public Methods
 
 ***
 ##__Construct()
