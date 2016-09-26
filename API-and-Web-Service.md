@@ -5,9 +5,12 @@ Importantly, the "Content-Type" header must be set to "application/json".
 
 The JSON request itself must contain the following three parameters:
 
-* __"lat"__ - A valid latitude floating point number between +/- 90 degrees.
-* __"lon"__ - A valid longitude floating point number between +/- 180 degrees.
-* __"numResults"__ - A positive integer representing how many professionals to return.
+* __"lat"__
+    * A valid latitude floating point number between +/- 90 degrees.
+* __"lon"__
+    * A valid longitude floating point number between +/- 180 degrees.
+* __"numResults"__
+    * A positive integer representing how many professionals to return.
 
 ##Example Request
 ```JSON
@@ -21,18 +24,27 @@ The JSON request itself must contain the following three parameters:
 ##Reponse
 Upon receiving a correctly formatted request, the server will respond with the result set.  This result set contains an array of professionals under "results" with the following keys.
 
-* __"id"__ - The primary key identifier for that result.  Used to distinguish between records for local database storage on the Android application.
-* __"name"__ - The name of the professional
-* __"address"__ - The address of the professional
-* __"email"__ - The email of the professional
-* __"latitude"__ - The latitude of the professional
-* __"longitude"__ - The longitude of the professional
-* __"distance"__ - The distance in meters between the latitude and longitude provided in the request, and the professional.
+* __"id"__
+    * The primary key identifier for that result.  Used to distinguish between records for local database storage on the Android application.
+* __"name"__
+    * The name of the professional
+* __"address"__
+    * The address of the professional
+* __"email"__
+    * The email of the professional
+* __"latitude"__
+    * The latitude of the professional
+* __"longitude"__
+    * The longitude of the professional
+* __"distance"__
+    * The distance in meters between the latitude and longitude provided in the request, and the professional.
 
 Following the result set is an array of statistics of the request with the following keys for debug purposes:
 
-* __"queryTime"__ - the time in milliseconds the query took to process on the remote server
-* __"searchRadius"__ - the diameter in km the geolocation algorithm searched around the location provided in the request to provide the results.
+* __"queryTime"__
+    * the time in milliseconds the query took to process on the remote server
+* __"searchRadius"__
+    * the diameter in km the geolocation algorithm searched around the location provided in the request to provide the results.
 
 ##Example Response
 ```JSON
