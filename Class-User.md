@@ -1,4 +1,4 @@
-This class handles user logins.
+__This class handles user logins.__
 
 ##Public Methods:
 
