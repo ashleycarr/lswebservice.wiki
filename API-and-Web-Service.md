@@ -6,7 +6,7 @@ Importantly, the "Content-Type" header must be set to "application/json".
 The JSON request itself must contain the following three parameters:
 
 * __"lat"__
-    * A valid latitude floating point number between +/- 90 degrees.
+    A valid latitude floating point number between +/- 90 degrees.
 * __"lon"__
     * A valid longitude floating point number between +/- 180 degrees.
 * __"numResults"__
