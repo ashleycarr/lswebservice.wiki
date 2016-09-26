@@ -9,7 +9,7 @@ This class handles and verifies JSON formatted requests from the client.
 ```PHP
 __construct(string $code)
 ```
-Constructor Method
+_Constructor Method_
 ###Parameters
 * string $code the received JSON code string from client
 
@@ -18,7 +18,7 @@ Constructor Method
 ```PHP
 getRequestParameters()
 ```
-Returns the coordinates of the client and requested number of results in an associative array.
+_Returns the coordinates of the client and requested number of results in an associative array._
 ###Parameters
 * string $code the received JSON code string from client
 
