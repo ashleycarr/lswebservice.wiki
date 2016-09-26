@@ -8,7 +8,7 @@ This application recieves API calls from the LifeSaver Android application, whic
 ##About
 * [About](About)
 
-##Usage and installation
+##Usage and Installation
 * [Installation](Installation)
 * [Administration Website](Administration-Website)
 * [API and Web Service Requests](API-and-Web-Service)
