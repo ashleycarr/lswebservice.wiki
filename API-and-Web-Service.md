@@ -23,13 +23,13 @@ The JSON request itself must contain the following three parameters:
 ##Reponse
 Upon receiving a correctly formatted request, the server will respond with the result set.  This result set contains an array of professionals under "results" with the following keys.
 
-* "id" - The primary key identifier for that result.  Used to distinguish between records for local database storage on the Android application.
-* "name" - The name of the professional
-* "address" - The address of the professional
-* "email" - The email of the professional
-* "latitude" - The latitude of the professional
-* "longitude" - The longitude of the professional
-* "distance" - The distance in meters between the latitude and longitude provided in the request, and the professional.
+* __"id"__ - The primary key identifier for that result.  Used to distinguish between records for local database storage on the Android application.
+* __"name"__ - The name of the professional
+* __"address"__ - The address of the professional
+* __"email"__ - The email of the professional
+* __"latitude"__ - The latitude of the professional
+* __"longitude"__ - The longitude of the professional
+* __"distance"__ - The distance in meters between the latitude and longitude provided in the request, and the professional.
 
 Following the result set is an array of statistics of the request with the following keys for debug purposes:
 
