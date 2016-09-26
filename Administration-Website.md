@@ -1,5 +1,5 @@
 ##Access
-After successful installation, accessing the back end of the service to input professionals is a matter of navigating to the administration page in any web browser.  The URL for the website will be of the form __http://www.mysite.com/public_dir_with_installed_files/admin__.  Navigating to this page will present you with a login page where you will need to enter your credentials set up during installation.
+After successful installation, accessing the back end of the service to input professionals is a matter of navigating to the administration page in any web browser.  The URL for the website will be of the form __<www.mysite.com/public_dir_with_installed_files/admin>__.  Navigating to this page will present you with a login page where you will need to enter your credentials set up during installation.
 
 ##Adding professionals
 Simply clicking on the "Add Professional" link on the navigation panel will present a window where you will be able to add a professional.  In this window you will enter the professional's name, address, email and phone number.  This will be used to generate a latitude and longitude automatically for the address using google's geocoding API.
