@@ -17,7 +17,7 @@ The JSON request itself must contain the following three parameters:
 ##Reponse
 Upon receiving a correctly formatted request, the server will respond with the result set.  This result set contains an array of professionals under "results" with the following keys.
 
-* "id" - The primary key identifier for that result.  Used to distinguish between records for local database storage on the Android application
+* "id" - The primary key identifier for that result.  Used to distinguish between records for local database storage on the Android application.
 * "name" - The name of the professional
 * "address" - The address of the professional
 * "email" - The email of the professional
@@ -89,4 +89,10 @@ Following the result set is an array of statistics of the request with the follo
         "queryTime": "39.192ms",
         "searchRadias": "28.4672km"
       }
+    }
+
+Should the server receive an invalid request, it will simply respond with a JSON message with an "ErrorMessage" key with a string explaining the error.  For example if the request contains an invalid latitude or longitude the server will respond with:
+
+    {
+        "ErrorMessage": "APIRequest: Invalid client coordinates."
     }
