@@ -1,4 +1,3 @@
-#Class: User
 This class handles user logins.
 ##Public Methods:
 ***
