@@ -5,7 +5,7 @@ This class handles and verifies JSON formatted requests from the client.
 
 ##Public Methods
 ***
-##<a name='1'></a>__construct()
+##<a name="1"></a>__construct()
 ```PHP
 __construct(string $code)
 ```
@@ -14,7 +14,7 @@ Constructor Method
 * string $code the received JSON code string from client
 
 ***
-##<a name='2'></a>getRequestParameters()
+##<a name="2"></a>getRequestParameters()
 ```PHP
 getRequestParameters()
 ```
