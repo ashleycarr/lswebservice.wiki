@@ -34,8 +34,7 @@ Upon receiving a correctly formatted request, the server will respond with the r
 Following the result set is an array of statistics of the request with the following keys for debug purposes:
 
 * "queryTime" - the time in milliseconds the query took to process on the remote server
-* "searchRadius" - the area the search algorithm had to look around the location provided in the request to provide the results. 
-
+* "searchRadius" - the diameter in km the geolocation algorithm searched around the location provided in the request to provide the results.
 
 ##Example Response
 ```JSON
