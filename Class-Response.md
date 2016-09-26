@@ -1,9 +1,10 @@
-This class handles the formatting of the response to the client request
+__This class handles the formatting of the response to the client request__
+
+##Public Methods
 
 1. [__construct()](#__construct)
 1. [__tostring()](#__tostring)
 
-##Public Methods
 ***
 ##__construct()
 ```PHP
