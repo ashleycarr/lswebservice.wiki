@@ -17,6 +17,7 @@ getRequestParameters()
 Returns the coordinates of the client and requested number of results in an associative array.
 ###Parameters
 * string $code the received JSON code string from client
+
 ###Returns
 An assoc array with the following keys:
 * 'lat' - Latitude of client
