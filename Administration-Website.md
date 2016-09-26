@@ -11,6 +11,7 @@ Click on the "Search Professionals" link on the navigation panel.  This will pre
 
 ##Deleting professionals
 After each entry in the main professional list in the center of the screen is the delete icon which looks like a trash can:
+
 ![Delete Icon](https://github.com/ashleycarr/lswebservice/blob/master/admin/images/trash.png)
 
 Clicking on this icon following the the professional you wish to delete will immediately remove it from the database.
