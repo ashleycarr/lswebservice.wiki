@@ -9,7 +9,7 @@ This class handles the formatting of the response to the client request
 ```PHP
 __construct($resultSet)
 ```
-Constructor method
+_Constructor method_
 ###Parameters:
 * array $resultSet An associative array containing the response result set.
 
@@ -18,6 +18,6 @@ Constructor method
 ```PHP
 __tostring()
 ```
-Encodes the results as a json object for sending to the client.
+_Encodes the results as a json object for sending to the client._
 ###Returns
 string - JSON encoded string ready to send.
