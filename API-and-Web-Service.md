@@ -1,7 +1,7 @@
 #API and Web Service:
 
 ##API Message Formatting
-Http calls to the web service are to be in JSON format.
+HTTP Post Request calls to the web service are to be in JSON format.
 
 Importantly, the "Content-Type" header must be set to "application/json".
 
