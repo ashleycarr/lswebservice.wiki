@@ -1,4 +1,6 @@
-This class handles sending and receiving of API requests and responses.
+__This class handles sending and receiving of API requests and responses.__
+
+##Public Methods
 
 1. [getClientRequest()](#getclientrequest)
 1. [sendClientResponse()](#sendclientresponse)
@@ -6,7 +8,6 @@ This class handles sending and receiving of API requests and responses.
 1. [sendHeaders()](#sendheaders)
 1. [sendJSONContentTypeHeader()](#sendjsoncontenttypeheader)
 
-##Public Methods
 ***
 ##getClientRequest()
 ```PHP
