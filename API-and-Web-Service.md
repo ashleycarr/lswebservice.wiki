@@ -97,10 +97,10 @@ Following the result set is an array of statistics of the request with the follo
 ```
 
 ##Error Handling
-Should the server receive an invalid request, it will simply respond with a JSON message with an "ErrorMessage" key with a string explaining the error.  For example if the request contains an invalid latitude or longitude the server will respond with:
+Should the server receive an invalid request, it will simply respond with a JSON message with an "errorMessage" key with a string explaining the error.  For example if the request contains an invalid latitude or longitude the server will respond with:
 
 ```JSON
 {
-    "ErrorMessage": "APIRequest: Invalid client coordinates."
+    "errorMessage": "APIRequest: Invalid client coordinates."
 }
 ```
