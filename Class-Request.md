@@ -1,0 +1,22 @@
+##Class: Request
+This class handles and verifies JSON formatted requests from the client.
+##Public Methods
+***
+##__construct()
+```PHP
+__construct(string $code)
+```
+Constructor Method
+##Parameters
+string $code the received JSON code string from client
+***
+##getRequestParameters()
+```PHP
+getRequestParameters()
+```
+Returns the coordinates of the client and requested number of results in an associative array with the following keys:
+* 'lat' - Latitude of client
+* 'lon' - Longitude of client
+* 'numResults' - Number of results requested
+##Parameters
+string $code the received JSON code string from client
