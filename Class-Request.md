@@ -1,4 +1,3 @@
-#Class: Request
 This class handles and verifies JSON formatted requests from the client.
 ##Public Methods
 ***
