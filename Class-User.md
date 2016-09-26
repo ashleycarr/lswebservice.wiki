@@ -1,5 +1,7 @@
 This class handles user logins.
 
+##Public Methods:
+
 1. [__construct()](#__construct)
 1. [authenticate()](#authenticate)
 1. [updatePassword()](#updatepassword)
@@ -8,7 +10,6 @@ This class handles user logins.
 1. [isLoggedIn()](#isloggedin)
 1. [getUsername()](#getusername)
 
-##Public Methods:
 ***
 ##__construct()
 ```PHP
