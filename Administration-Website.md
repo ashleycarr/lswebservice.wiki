@@ -5,6 +5,8 @@ After successful installation, accessing the back end of the service to input pr
 
 Navigating to this page will present you with a login page where you will need to enter your credentials set up during installation.
 
+![Login Page](https://github.com/ashleycarr/lswebservice/blob/master/admin/images/login.png)
+
 ##Adding professionals
 Simply clicking on the "Add Professional" link on the navigation panel will present a window where you will be able to add a professional.  In this window you will enter the professional's name, address, email and phone number.  This will be used to generate a latitude and longitude automatically for the address using google's geocoding API.
 
