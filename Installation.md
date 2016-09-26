@@ -9,7 +9,7 @@ This is a simple matter of extracting the application to a public folder availab
 ##Installing the MySQL Database, Tables and Users.
 Included with the package is a simple MySQL script called "webservice.sql". This file contains all the required SQL commands to install the required database structure.
 
-Using an interface like PHPMyAdmin or the MySQL command line utilities with this script will allow you to install the required database structure.
+Using an interface like PHPMyAdmin or the MySQL command line utilities with this script will allow you to install the required database structure.  For example type the following into the command line:
 
 `
 mysql -u username -p database_name < webservice.sql
