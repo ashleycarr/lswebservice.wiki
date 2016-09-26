@@ -1,4 +1,3 @@
-#Library Functions
 This file contains a number of functions used for the Lifesaver Web Service
 ***
 ##getClosestProfessionals()
