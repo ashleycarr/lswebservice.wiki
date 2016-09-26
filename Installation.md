@@ -1,4 +1,3 @@
-#Installation
 Installation of the Lifesaver web service is completed in two main parts.
 
 ##Requirements
