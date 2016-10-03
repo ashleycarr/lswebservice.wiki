@@ -22,7 +22,9 @@ sendClientResponse(\Lifesaver\APIHandlers\Response $response)
 ```
 _Sends the client a result set response._
 ###Parameters
-* \Lifesaver\APIHandlers\Response $response the result set response object to send
+| Type                            | Name      | Description                            |
+|---------------------------------|-----------|----------------------------------------|
+| \Lifesaver\APIHandlers\Response | $response | The result set response object to send |
 
 ***
 ##setExpectedHeaders()
@@ -31,7 +33,9 @@ setExpectedHeaders(array $headerVals)
 ```
 _Sets the headers to check for when receiving a request_
 ###Parameters
-* array $headerVals Assoc array of required headers
+| Type  | Name        | Description                     | e.g.                                        |
+|-------|-------------|---------------------------------|---------------------------------------------|
+| array | $headerVals | Assoc array of required headers | array('content-type' => 'application/json') |
 
 ***
 ##sendHeaders()
@@ -40,8 +44,9 @@ sendHeaders($codeNum)
 ```
 _Sends the client the appropriate headers_
 ###Parameters
-* $codeNum the HTTP response code number to send
-
+| Type | Name     | Description                            | e.g.     |
+|------|----------|----------------------------------------|----------|
+| int  | $codeNum | The HTTP response code number to send. | 400, 200 |
 ***
 ##sendJSONContentTypeHeader()
 ```PHP
