@@ -12,7 +12,9 @@ __construct(string $code)
 ```
 _Constructor Method_
 ###Parameters
-* string $code the received JSON code string from client
+| Type   | Name  | Description                                | e.g.                                            |
+|--------|-------|--------------------------------------------|-------------------------------------------------|
+| string | $code | The received JSON code string from client. | '{"lat":-31.89, "lon":115.78, "numResults": 5}' |
 
 ***
 ##getRequestParameters()
@@ -20,8 +22,6 @@ _Constructor Method_
 getRequestParameters()
 ```
 _Returns the coordinates of the client and requested number of results in an associative array._
-###Parameters
-* string $code the received JSON code string from client
 
 ###Returns
 An assoc array with the following keys:
