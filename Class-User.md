@@ -17,7 +17,9 @@ __construct($userName)
 ```
 _Class constructor._
 ###Parameters
-* string $userName The username of this logged in user.
+| Type   | Name      | Description                    | e.g.    |
+|--------|-----------|--------------------------------|---------|
+| string | $userName | The username for this session. | 'admin' |
 
 ***
 ##authenticate()
@@ -26,7 +28,9 @@ authenticate(string $password)
 ```
 _Authenticates a user by verifying their credentials in the database._
 ###Parameters
-* string $password the user's password
+| Type   | Name      | Description                    | e.g.         |
+|--------|-----------|--------------------------------|--------------|
+| string | $password | The user's password to verify. | 'Myp4ssword' |
 
 ###Returns
 * Boolean - true if verified
@@ -38,8 +42,10 @@ updatePassword(string  $oldPassword, string  $newPassword)
 ```
 _Updates a users password in the database_
 ###Parameters
-* string $oldPassword the user's old password
-* string $newPassword the user's new password to update
+| Type   | Name         | Description              | e.g.            |
+|--------|--------------|--------------------------|-----------------|
+| string | $oldPassword | The user's old password. | 'My0ldP4SsWord' |
+| string | $newPassword | The user's new password. | 'N3wP4sSw0rD!'  |
 
 ###Returns
 * boolean — true if the password was successfully updated
