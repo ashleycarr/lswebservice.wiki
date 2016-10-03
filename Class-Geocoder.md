@@ -22,7 +22,9 @@ setRegion(string $region)
 ```
 _Sets the region to base the geocoding._
 ###Parameters
-* string $region two letter region code to base results
+| Type   | Name     | Description                            | e.g. |
+|--------|----------|----------------------------------------|------|
+| string | $region  | two letter region code to base results | 'AU' |
 
 ***
 ##getCoordinatesOfStreetAddress()
@@ -31,7 +33,10 @@ getCoordinatesOfStreetAddress(string $address)
 ```
 _Returns the geo coordinates of a street address._
 ###Parameters
-* string $address Raw address string to look up.
+
+| Type   | Name     | Description                    | e.g.                       |
+|--------|----------|--------------------------------|----------------------------|
+| string | $address | Raw address string to look up. | '123 My Street Perth 6018' |
 
 ###Returns
 * Associative array containing two keys
