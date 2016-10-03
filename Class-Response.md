@@ -12,7 +12,9 @@ __construct($resultSet)
 ```
 _Constructor method_
 ###Parameters:
-* array $resultSet An associative array containing the response result set.
+| Type   | Name       | Description                                           |
+|--------|------------|-------------------------------------------------------|
+| array  | $resultSet | An associative array containing the query result set. |
 
 ***
 ##__tostring()
