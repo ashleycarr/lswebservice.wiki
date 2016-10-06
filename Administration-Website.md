@@ -19,3 +19,10 @@ After each entry in the main professional list in the center of the screen is th
 ![Delete Icon](https://github.com/ashleycarr/lswebservice/blob/master/admin/images/trash.png)
 
 Clicking on this icon following the the professional you wish to delete will immediately remove it from the database.
+
+##Updating professionals
+After each entry in the main professional list in the center of the screen is the edit icon:
+
+![Edit Icon](https://github.com/ashleycarr/lswebservice/blob/master/admin/images/edit.png)
+
+Clicking on this icon following the the professional you wish to update will bring up an update window which allows you to modify any detail about the selected professional.
