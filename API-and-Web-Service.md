@@ -29,7 +29,7 @@ Upon receiving a correctly formatted request, the server will respond with the r
 * __"name"__
     * The name of the professional
 * __"address1"__
-    * The first address line of the professional, this contains any details such as floor, shop and room numbers etc.
+    * The first address line of the professional, this contains any details such as the building/shop name, floor, shop and room number. etc.
 * __"address2"__
     * The second address line of the professional, this contains the actual street address
 * __"state"__
