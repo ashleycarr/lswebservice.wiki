@@ -29,9 +29,9 @@ Upon receiving a correctly formatted request, the server will respond with the r
 * __"name"__
     * The name of the professional
 * __"address1"__
-    * The first address line of the professional, this contains any details such as the building/shop name, floor, shop and room number. etc.
+    * The first address line of the professional, this contains any details such as the building/shop name, and floor, shop or room numbers etc. This field is optional and may be an empty string.
 * __"address2"__
-    * The second address line of the professional, this contains the actual street address
+    * The second address line of the professional, this contains the actual street address.  This field is not optional.
 * __"state"__
     * The state the professional resides
 * __"postcode"__
