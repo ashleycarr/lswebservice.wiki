@@ -83,10 +83,10 @@ Following the result set is an array of statistics of the request with the follo
       "distance": 1703.553467
     },
     {
-      "id": 31,
-      "name": "Cesar Ariza Millan",
-      "address1": "Vital Conversations",
-      "address2": "246 Churchill Avenue, Subiaco",
+      "id": 29,
+      "name": "Vital Conversations",
+      "address1": "",
+      "address2": " 246 Churchill Avenue, Subiaco",
       "state": "WA",
       "postcode": 6008,
       "phone": "0893828274",
@@ -96,10 +96,10 @@ Following the result set is an array of statistics of the request with the follo
       "distance": 1759.341309
     },
     {
-      "id": 29,
-      "name": "Vital Conversations",
-      "address1": "",
-      "address2": " 246 Churchill Avenue, Subiaco",
+      "id": 31,
+      "name": "Cesar Ariza Millan",
+      "address1": "Vital Conversations",
+      "address2": "246 Churchill Avenue, Subiaco",
       "state": "WA",
       "postcode": 6008,
       "phone": "0893828274",
@@ -123,7 +123,7 @@ Following the result set is an array of statistics of the request with the follo
     }
   ],
   "statistics": {
-    "queryTime": "41.844ms",
+    "queryTime": "5.736ms",
     "searchRadius": "3.5584km"
   }
 }
