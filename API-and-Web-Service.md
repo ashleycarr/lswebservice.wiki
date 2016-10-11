@@ -28,8 +28,14 @@ Upon receiving a correctly formatted request, the server will respond with the r
     * The primary key identifier for that result.  Used to distinguish between records for local database storage on the Android application.
 * __"name"__
     * The name of the professional
-* __"address"__
-    * The address of the professional
+* __"address1"__
+    * The first address line of the professional, this contains any details such as floor, shop and room numbers etc.
+* __"address2"__
+    * The second address line of the professional, this contains the actual street address
+* __"state"__
+    * The state the professional resides
+* __"postcode"__
+    * The professional's postcode
 * __"email"__
     * The email of the professional
 * __"latitude"__
@@ -51,59 +57,74 @@ Following the result set is an array of statistics of the request with the follo
 {
   "results": [
     {
-      "id": 3,
-      "name": "Miss Talya Carter",
-      "address": "166 Brighton Road, Suite 13, Level 3 Scarborough WA 6019",
-      "phone": "0472517816",
-      "email": "info@tlcpsychologicalservices.com.au",
-      "latitude": -31.8978224,
-      "longitude": 115.7746571,
-      "distance": 1423.854858
+      "id": 30,
+      "name": "Julia Griffiths",
+      "address1": "Unit 3",
+      "address2": "211 Park Street, Subiaco",
+      "state": "WA",
+      "postcode": 6008,
+      "phone": "0412919731",
+      "email": "jgpsych@iinet.net.au",
+      "latitude": -31.94985,
+      "longitude": 115.82523,
+      "distance": 1522.324585
     },
     {
-      "id": 2,
-      "name": "Dr Craig Harms",
-      "address": "4B / 151 Herdsman Parade Wembley WA 6014",
-      "phone": "0892841767",
-      "email": "CHarms@westhealth.com.au",
-      "latitude": -31.9329815,
-      "longitude": 115.804442,
-      "distance": 2801.666504
+      "id": 32,
+      "name": "Aaronlea Psychology Service",
+      "address1": "Suite 38, Subiaco Mews",
+      "address2": "375 Hay Street, Subiaco",
+      "state": "WA",
+      "postcode": 6008,
+      "phone": "0893806099",
+      "email": "",
+      "latitude": -31.9474868,
+      "longitude": 115.8265732,
+      "distance": 1703.553467
     },
     {
-      "id": 1,
-      "name": "Ms Theodora Volleman",
-      "address": "Suite 1, 118 Flora Tce, Flora Wellbeing Centre North Beach WA 6020",
-      "phone": "0472517816",
-      "email": "info@tlcpsychologicalservices.com.au",
-      "latitude": -31.861,
-      "longitude": 115.758,
-      "distance": 3547.276855
+      "id": 31,
+      "name": "Cesar Ariza Millan",
+      "address1": "Vital Conversations",
+      "address2": "246 Churchill Avenue, Subiaco",
+      "state": "WA",
+      "postcode": 6008,
+      "phone": "0893828274",
+      "email": "info@vitalconversations.com.au",
+      "latitude": -31.94767,
+      "longitude": 115.82747,
+      "distance": 1759.341309
     },
     {
-      "id": 4,
-      "name": "Dr Sarron Goldman",
-      "address": "210 Wanneroo Road, Unit 3b Lake Goollelal Medical Centre, Coolbinia WA 6050",
-      "phone": "0863045824",
-      "email": "sarrongoldman@yahoo.com.au",
-      "latitude": -31.913,
-      "longitude": 115.854,
-      "distance": 7515.653809
+      "id": 29,
+      "name": "Vital Conversations",
+      "address1": "",
+      "address2": " 246 Churchill Avenue, Subiaco",
+      "state": "WA",
+      "postcode": 6008,
+      "phone": "0893828274",
+      "email": "info@vitalconversations.com.au",
+      "latitude": -31.94767,
+      "longitude": 115.82747,
+      "distance": 1759.341309
     },
     {
-      "id": 5,
-      "name": "Ms Wendy Britten",
-      "address": "10 Grosvenor Road  Mount Lawley WA 6050",
-      "phone": "0893712569",
-      "email": "wendyjb@westnet.net.au",
-      "latitude": -31.934605,
-      "longitude": 115.8710275,
-      "distance": 9570.018555
+      "id": 18,
+      "name": "Tony Schneider",
+      "address1": "Suite 5",
+      "address2": "5 Colin Street, West Perth",
+      "state": "WA",
+      "postcode": 6005,
+      "phone": "0893214145",
+      "email": "schneider@iinet.net.au",
+      "latitude": -31.9521355,
+      "longitude": 115.840563,
+      "distance": 2830.314209
     }
   ],
   "statistics": {
-    "queryTime": "39.192ms",
-    "searchRadius": "28.4672km"
+    "queryTime": "41.844ms",
+    "searchRadius": "3.5584km"
   }
 }
 ```
